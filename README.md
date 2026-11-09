@@ -1,7 +1,7 @@
 <p align="center">
-<img width="498" height="498" alt="rwappin-full-spectrum-souls" src="https://github.com/user-attachments/assets/c2c7a13a-10fe-40a3-994b-416a435acbd6" />
+<img width="360" height="500" alt="Glowstick_Intro" src="https://github.com/user-attachments/assets/06815497-b48c-40ef-8d9b-d9e8ddff3421" />
 
   
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<p align="center">
-  <a href="https://nastymajesty.atabook.org/">atabook!</a>
+  <a href="https://nastymajesty.atabook.org/">新book</a>
 </p>
