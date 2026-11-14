@@ -1,7 +1,7 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=300&duration=10&pause=1000&color=50A71F&repeat=false&width=700&lines=are+you+sure+'bout+that%2C+honeybunch%3F" alt="Typing SVG" /></a>
 
 <p align="center">
-</a><img width="656" height="380" alt="image-7402-gradientmap pro" src="https://github.com/user-attachments/assets/6b305baa-d716-426f-a4f1-a5506767f217" />
+<img width="656" height="380" alt="Untitled Design" src="https://github.com/user-attachments/assets/97342aa8-d322-4894-89f3-6c8589fdb361" />
 </p>
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
