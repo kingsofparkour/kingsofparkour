@@ -1,5 +1,8 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&duration=1&pause=1000000&color=F71A2F&width=435&lines=that+invention+is+garbage+anyways." alt="Typing SVG" /></a>
 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&duration=1&pause=1000000&color=C53539&width=435&lines=no+its+not%2C+it+actually+works!" alt="Typing SVG" /></a>
+
+
 <details>
   <summary>info</summary>
   to be clear I do not support lego/shallot in any way. if you think otherwise, dni.
@@ -11,6 +14,3 @@
 ceo of recyclingcup ♡
 </details>
 
-
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&duration=1&pause=1000000&color=C53539&width=435&lines=no+its+not%2C+it+actually+works!" alt="Typing SVG" /></a>
