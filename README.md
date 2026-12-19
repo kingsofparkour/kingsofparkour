@@ -11,4 +11,6 @@
 ceo of recyclingcup ♡
 </details>
 
+
+
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&duration=1&pause=1000000&color=C53539&width=435&lines=no+its+not%2C+it+actually+works!" alt="Typing SVG" /></a>
