@@ -7,9 +7,9 @@
   <summary>info</summary>
   to be clear I do not support lego/shallot in any way. if you think otherwise, dni.
   
-  I also dont have a dni, besides pro, dark, comshippers. I dont want anyone with any of these labels to talk to me. if your not any of these its fine to int but I block freely
+  besides that if you are a pro, dark, comshippers, I dont want people with any of these labels to talk to me. if your not any of these its fine to int but I block freely. c+h is also allowed with anyone besides if you are in my dni. 
 
-  I ironically like object terror because of the stupidity of the humour (not including in ep1), and the characters. I do have interest in other object shows such as aib, bfdi, ii, ab, and tnm. all are nice watches. on object terror, my comfs are paint and whipped cream and I still can't believe beep boop is still in and how el nudelo spider rejoined.
+  I ironically like object terror because of the stupidity of the humour (not including in ep1), and the characters. I do have interest in other object shows such as aib, bfdi, ii, ab, and tnm. all are nice watches. on object terror, my comfs are paint and whipped cream... thats it.
 
 ceo of recyclingcup ♡
 </details>
